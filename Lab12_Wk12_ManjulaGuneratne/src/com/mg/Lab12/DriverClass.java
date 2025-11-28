@@ -16,7 +16,7 @@ public class DriverClass {
 		System.out.println("This is your starting balance: "+acc1.remainingBalance()+"\n");
 		
 		while(choice !='e') {
-			
+			// Input user chooses
 			System.out.println("Do you want to Deposit(d), Withdraw(w) or exit(e)");
 			choice = scan.next().charAt(0);			
 
